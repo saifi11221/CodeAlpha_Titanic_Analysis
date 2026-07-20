@@ -1,46 +1,112 @@
-# CodeAlpha Titanic Analysis Project
+# 🚢 Titanic Data Analysis
 
-## Project Overview
-This project focuses on Exploratory Data Analysis (EDA) and Data Visualization using the Titanic dataset.
+An Exploratory Data Analysis (EDA) project on the Titanic dataset using Python. This project explores passenger demographics, survival patterns, and relationships between different features through data cleaning, statistical analysis, and visualizations.
 
-The main objective of this project is to analyze passenger data, identify patterns, handle missing values, and extract meaningful insights through statistical analysis and visualizations.
+---
 
-## Dataset
-Titanic Dataset
+## 📌 Project Overview
 
-## Tools & Technologies
+The objective of this project is to explore the Titanic dataset and identify the factors that influenced passenger survival. The project includes data preprocessing, exploratory data analysis, and visualizations to uncover meaningful insights.
+
+---
+
+## 📂 Dataset
+
+- **Dataset:** Titanic Dataset
+- **Records:** 891 passengers
+- **Features:** Passenger demographics, ticket details, fare, class, age, gender, embarkation point, and survival status.
+
+---
+
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
+- NumPy
 - Matplotlib
-- Google Colab
 - Jupyter Notebook
 
-## Tasks Completed
+---
 
-### Task 2: Exploratory Data Analysis (EDA)
-- Dataset structure exploration
-- Data cleaning
-- Missing value handling
-- Statistical analysis
-- Correlation analysis
-- Identifying trends and patterns
+## 📊 Project Workflow
 
-### Task 3: Data Visualization
-Created visualizations including:
-- Survival analysis
-- Gender distribution
-- Passenger class analysis
-- Age distribution
-- Fare distribution
-- Embarkation analysis
-- Survival comparison by class
+- Data Loading
+- Data Cleaning
+- Handling Missing Values
+- Exploratory Data Analysis (EDA)
+- Statistical Summary
+- Correlation Analysis
+- Data Visualization
+- Insights and Conclusion
 
-## Key Insights
-- The dataset contains 891 passenger records.
-- Female passengers had a higher survival rate compared to males.
-- Most passengers belonged to Passenger Class 3.
-- Age and fare distribution showed variations among passengers.
-- Missing values were handled before analysis.
+---
 
-## Conclusion
-The analysis helped in understanding passenger characteristics and survival patterns using EDA techniques and visualization methods.
+## 📈 Visualizations
+
+The project includes visualizations such as:
+
+- Survival Distribution
+- Gender-wise Survival Rate
+- Passenger Class Distribution
+- Age Distribution
+- Fare Distribution
+- Embarkation Port Analysis
+- Survival by Passenger Class
+- Correlation Heatmap
+
+---
+
+## 🔍 Key Insights
+
+- The dataset contains **891 passenger records**.
+- Female passengers had a significantly higher survival rate than male passengers.
+- Most passengers traveled in **Third Class**.
+- Passenger class had a strong relationship with survival probability.
+- Missing values were cleaned before analysis.
+- Age and fare showed noticeable variation across passenger classes.
+
+---
+
+## 📁 Project Structure
+
+```
+titanic-data-analysis/
+│
+├── Titanic_Analysis.ipynb
+├── train.csv
+├── README.md
+└── images/
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone this repository.
+2. Install the required libraries.
+3. Open the notebook in Jupyter Notebook or Google Colab.
+4. Run all cells to reproduce the analysis.
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project, I improved my skills in:
+
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Python Programming
+- Pandas
+- Matplotlib
+- Analytical Thinking
+
+---
+
+## 📬 Contact
+
+**Saif Ullah**
+
+📧 Email: saifal106@gmail.com
+
+GitHub: https://github.com/saifullah-1
